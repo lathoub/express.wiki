@@ -18,7 +18,7 @@ const express = require('express');
 const app = express(); // the main app
 const admin = express(); // the sub app
 
-admin.get("/", (req, res) => {
+admin.get(F("/"), [](request &req, response &res, const NextCallback next) {
   console.log(admin.mountpath) // /admin
   res.send("Admin Homepage");
 })
@@ -35,7 +35,7 @@ const express = require('express')
 const app = express()
 const router = app.router
 
-router.get("/", (req, res) => {
+router.get(F("/"), [](request &req, response &res, const NextCallback next) {
   res.send("hello world");
 })
 
@@ -53,11 +53,11 @@ admin.on('mount', (parent) => {
   console.log(parent) // refers to the parent app
 })
 
-admin.get('/', (req, res) => {
-  res.send('Admin Homepage')
+admin.get(F("/"), [](request &req, response &res, const NextCallback next) {
+  res.send("Admin Homepage");
 })
 
-app.use('/admin', admin)
+app.use("/admin", admin);
 ```
 
 ## Methods
