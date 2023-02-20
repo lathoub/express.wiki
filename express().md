@@ -3,6 +3,8 @@ Creates an Express application. The express() function is a top-level function e
 ```cpp
 #include <Express.h>
 using namespace EXPRESS_NAMESPACE;
+
+EXPRESS_CREATE_NAMED_INSTANCE(app);
 ```
 
 ## Methods
