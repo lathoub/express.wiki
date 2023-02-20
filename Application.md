@@ -43,9 +43,27 @@ app.listen(3000);
 ```
 ## Events
 ### [ ] mount
+The mount event is fired on a sub-app, when it is mounted on a parent app. The parent app is passed to the callback function.
+
+```cpp
+const admin = express()
+
+admin.on('mount', (parent) => {
+  console.log('Admin Mounted')
+  console.log(parent) // refers to the parent app
+})
+
+admin.get('/', (req, res) => {
+  res.send('Admin Homepage')
+})
+
+app.use('/admin', admin)
+```
 
 ## Methods
 ### [ ] app.all()
+
+
 ### [ ] app.delete()
 ### [ ] app.disable()
 ### [ ] app.disabled()
