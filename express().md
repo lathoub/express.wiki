@@ -1,5 +1,10 @@
 Creates an Express application. The express() function is a top-level function exported by the express module.
 
+```cpp
+#include <Express.h>
+using namespace EXPRESS_NAMESPACE;
+```
+
 ## Methods
 ### [ ] express.json()
 This is a built-in middleware function in Express. It parses incoming requests with JSON payloads and is based on [body-parser](https://expressjs.com/resources/middleware/body-parser.html).
