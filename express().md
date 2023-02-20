@@ -1,17 +1,17 @@
 Creates an Express application. The express() function is a top-level function exported by the express module.
 
 ## Methods
-### express.json()
+### [ ] express.json()
 This is a built-in middleware function in Express. It parses incoming requests with JSON payloads and is based on [body-parser](https://expressjs.com/resources/middleware/body-parser.html).
 
 Returns middleware that only parses JSON and only looks at requests where the Content-Type header matches the type option. This parser accepts any Unicode encoding of the body and supports automatic inflation of gzip and deflate encodings.
 
 A new body object containing the parsed data is populated on the request object after the middleware (i.e. req.body), or an empty object ({}) if there was no body to parse, the Content-Type was not matched, or an error occurred.
-### express.static()
+### [ ] express.static()
 This is a built-in middleware function in Express. It serves static files and is based on serve-static
-### express.Router()
+### [ ] express.Router()
 Creates a new router object.
-### express.urlencoded()
+### [ ] express.urlencoded()
 This is a built-in middleware function in Express. It parses incoming requests with urlencoded payloads and is based on body-parser.
 
 Returns middleware that only parses urlencoded bodies and only looks at requests where the Content-Type header matches the type option. This parser accepts only UTF-8 encoding of the body and supports automatic inflation of gzip and deflate encodings.
