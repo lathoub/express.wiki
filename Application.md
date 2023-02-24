@@ -1,13 +1,21 @@
 ## Propoerties
-### [ ] app.locals
+### [x] app.locals
 The app.locals object has properties that are local variables within the application, and will be available in templates rendered with res.render.
 
 ```cpp
-console.dir(app.locals.title);
-// => 'My App'
+console.dir(app.locals[F("title")]);
+// => "My App"
 
-console.dir(app.locals.email);
-// => 'me@myapp.com'
+console.dir(app.locals[F("email")]);
+// => "me@myapp.com"
+```
+Once set, the value of app.locals properties persist throughout the life of the application, in contrast with `res.locals` properties that are valid only for the lifetime of the request.
+
+You can access local variables in templates rendered within the application. This is useful for providing helper functions to templates, as well as application-level data. Local variables are available in middleware via req.app.locals (see `req.app`)
+
+```cpp
+app.locals[F("title")] = 'My App'
+app.locals[F("email")] = 'me@myapp.com'
 ```
 
 ### [ ] app.mountpath
