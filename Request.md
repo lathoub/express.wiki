@@ -31,7 +31,20 @@ If there is more than one `X-Forwarded-Host` header in the request, the value of
 ### [ ] req.acceptsCharsets()
 ### [ ] req.acceptsEncodings()
 ### [ ] req.acceptsLanguages()
-### [ ] req.get()
+### [x] req.get()
+Returns the specified HTTP request header field (case-insensitive match). The Referrer and Referer fields are interchangeable.
+
+```cpp
+req.get(F("Content-Type"))
+// => "text/plain"
+
+req.get(F("content-type"))
+// => "text/plain"
+
+req.get(F("Something"))
+// => undefined
+```
+
 ### [ ] req.is()
 ### [x] req.range()
 Range header parser.
