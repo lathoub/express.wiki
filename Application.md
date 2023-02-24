@@ -72,7 +72,15 @@ app.use("/admin", admin);
 ### [ ] app.all()
 
 
-### [ ] app.delete()
+### [x] app.del()
+Routes HTTP DELETE requests to the specified path with the specified callback functions. For more information, see the routing guide.
+
+```cpp
+app.delete("/", [](request &req, response &res, const NextCallback next) => {
+  res.send(F("DELETE request to homepage"));
+})
+```
+
 ### [ ] app.disable()
 ### [ ] app.disabled()
 ### [ ] app.enable()
