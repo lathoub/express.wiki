@@ -33,7 +33,20 @@ If there is more than one `X-Forwarded-Host` header in the request, the value of
 ### [ ] req.acceptsLanguages()
 ### [ ] req.get()
 ### [ ] req.is()
-### [ ] req.range()
+### [x] req.range()
 Range header parser.
 
 The size parameter is the maximum size of the resource.
+
+```cpp
+// parse header from request
+auto range = req.range(20); // clamp to 20 bytes
+
+// the type of the range
+if (range.type == F("bytes")) {
+  // the ranges
+  for (auto [start, end] : range.ranges)
+    // do something with start and end
+  })
+}
+```
