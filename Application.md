@@ -14,8 +14,8 @@ Once set, the value of `app.locals` properties persist throughout the life of th
 You can access local variables in templates rendered within the application. This is useful for providing helper functions to templates, as well as application-level data. Local variables are available in middleware via `req.app.locals` (see req.app)
 
 ```cpp
-app.locals[F("title")] = 'My App'
-app.locals[F("email")] = 'me@myapp.com'
+app.locals[F("title")] = "My App"
+app.locals[F("email")] = "me@myapp.com"
 ```
 
 ### [ ] app.mountpath
