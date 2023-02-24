@@ -3,10 +3,10 @@
 The `app.locals` object has properties that are local variables within the application, and will be available in templates rendered with res.render.
 
 ```cpp
-console.dir(app.locals[F("title")]);
+serial.println(app.locals[F("title")]);
 // => "My App"
 
-console.dir(app.locals[F("email")]);
+serial.println(app.locals[F("email")]);
 // => "me@myapp.com"
 ```
 Once set, the value of `app.locals` properties persist throughout the life of the application, in contrast with `res.locals` properties that are valid only for the lifetime of the request.
