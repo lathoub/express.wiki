@@ -35,7 +35,10 @@ serial.println(req.ip)
 ```
 
 ### [ ] req.ips
-### [ ] req.method
+### [x] req.method
+Contains a string corresponding to the HTTP method of the request: GET, POST, PUT, and so on.
+
+
 ### [ ] req.originalUrl
 ### [ ] req.params
 ### [ ] req.path
