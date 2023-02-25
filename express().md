@@ -16,8 +16,17 @@ Returns middleware that only parses JSON and only looks at requests where the Co
 A new body object containing the parsed data is populated on the request object after the middleware (i.e. req.body), or an empty object ({}) if there was no body to parse, the Content-Type was not matched, or an error occurred.
 ### [ ] express.static()
 This is a built-in middleware function in Express. It serves static files and is based on serve-static
-### [ ] express.Router()
+### [x] express.Router()
 Creates a new router object.
+
+```cpp
+auto router = express::Router();
+```
+
+You can add middleware and HTTP method routes (such as get, put, post, and so on) to router just like an application.
+
+For more information, see Router.
+
 ### [ ] express.urlencoded()
 This is a built-in middleware function in Express. It parses incoming requests with urlencoded payloads and is based on body-parser.
 
