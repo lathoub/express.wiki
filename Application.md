@@ -117,10 +117,10 @@ Routes HTTP GET requests to the specified path with the specified callback funct
 | path  | The path for which the middleware function is invoked; can be any of: | F("/") (root path) |
 |   | A string representing a path. |   |
 | callback  | Callback functions; can be: | None |
-|   | A middleware function. | |
-|   | A series of middleware functions (separated by commas).| |
-|   | An vector of middleware functions. |   |
-|   | A combination of all of the above. |   |
+|   | - A middleware function. | |
+|   | - A series of middleware functions (separated by commas).| |
+|   | - A vector of middleware functions. |   |
+|   | - A combination of all of the above. |   |
 |   |   |   |
 |   | You can provide multiple callback functions that behave just like middleware, except that these callbacks can invoke next('route') to bypass the remaining route callback(s). You can use this mechanism to impose pre-conditions on a route, then pass control to subsequent routes if there is no reason to proceed with the current route. |   |
 
