@@ -17,7 +17,7 @@ A new body object containing the parsed data is populated on the request object 
 ### [ ] express.static()
 This is a built-in middleware function in Express. It serves static files and is based on serve-static
 ### [x] express.Router()
-Creates a new router object.
+Creates a new [router](https://github.com/lathoub/express/wiki/Router) object.
 
 ```cpp
 auto router = express::Router();
@@ -25,7 +25,7 @@ auto router = express::Router();
 
 You can add middleware and HTTP method routes (such as get, put, post, and so on) to router just like an application.
 
-For more information, see Router.
+For more information, see [Router](https://github.com/lathoub/express/wiki/Router).
 
 ### [ ] express.urlencoded()
 This is a built-in middleware function in Express. It parses incoming requests with urlencoded payloads and is based on body-parser.
