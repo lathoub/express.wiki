@@ -124,7 +124,7 @@ Routes HTTP GET requests to the specified path with the specified callback funct
 |   |   |   |
 |   | You can provide multiple callback functions that behave just like middleware, except that these callbacks can invoke next('route') to bypass the remaining route callback(s). You can use this mechanism to impose pre-conditions on a route, then pass control to subsequent routes if there is no reason to proceed with the current route. |   |
 
-For more information, see the routing guide.
+For more information, see the [routing guide](https://github.com/lathoub/express/wiki/Routing).
 
 Example
 
