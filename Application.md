@@ -95,7 +95,18 @@ By default, Express will use the engine based on the file extension. For example
 app.engine(F("mustache"), mustacheEXPRESS());
 ```
 
-### [ ] app.get()
+### [x] app.get()
+Returns the value of name app setting, where name is one of the strings in the app settings table. For example:
+
+```cpp
+app.get(F("title"));
+// => undefined
+
+app.set(F("title"), F("My Site"));
+app.get(F("title"));
+// => "My Site"
+```
+
 ### [ ] app.get()
 ### [ ] app.listen()
 ### [ ] app.METHOD()
