@@ -73,7 +73,7 @@ app.use("/admin", admin);
 
 
 ### [x] app.del()
-Routes HTTP DELETE requests to the specified path with the specified callback functions. For more information, see the routing guide.
+Routes HTTP DELETE requests to the specified path with the specified callback functions. For more information, see the [routing guide](https://github.com/lathoub/express/wiki/Routing).
 
 ```cpp
 app.delete("/", [](request &req, response &res, const NextCallback next) => {
