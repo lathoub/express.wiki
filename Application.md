@@ -107,7 +107,7 @@ app.get(F("title"));
 // => "My Site"
 ```
 
-### [ ] app.get()
+### [x] app.get()
 Routes HTTP GET requests to the specified path with the specified callback functions.
 
 #### Arguments
@@ -134,7 +134,21 @@ app.get(F("/"), [](request &req, response &res, const NextCallback next) {
 })
 ```
 
-### [ ] app.listen()
+### [x] app.listen()
+Binds and listens for connections on the specified host and port. 
+
+If port is omitted or is 0, the operating system will assign an arbitrary unused port, which is useful for cases like automated tasks (tests, etc.).
+
+```cpp
+#include <Express.h>
+using namespace EXPRESS_NAMESPACE;
+
+EXPRESS_CREATE_INSTANCE();
+
+...
+  app.listen(80, []() { LOG_I(F("Example app listening on port"), app.port); });
+```
+
 ### [ ] app.METHOD()
 ### [ ] app.param()
 ### [ ] app.path()
