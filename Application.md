@@ -85,7 +85,16 @@ app.delete("/", [](request &req, response &res, const NextCallback next) => {
 ### [ ] app.disabled()
 ### [ ] app.enable()
 ### [ ] app.enabled()
-### [ ] app.engine()
+### [x] app.engine()
+Registers the given template engine callback as ext.
+
+By default, Express will use the engine based on the file extension. For example, if you try to render a “foo.mustache” file, Express invokes the following internally, and caches the the subsequent calls to increase performance.
+
+```cpp
+// Register '.mustache' extension with The Mustache MUSTACHE
+app.engine(F("mustache"), mustacheEXPRESS());
+```
+
 ### [ ] app.get()
 ### [ ] app.get()
 ### [ ] app.listen()
