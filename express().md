@@ -9,7 +9,7 @@ EXPRESS_CREATE_NAMED_INSTANCE(app);
 
 ## Methods
 ### [ ] express.json()
-This is a built-in middleware function in Express. It parses incoming requests with JSON payloads and is based on [body-parser](https://expressjs.com/resources/middleware/body-parser.html).
+This is a built-in middleware function in Express. It parses incoming requests with JSON payloads and is based on body-parser.
 
 Returns middleware that only parses JSON and only looks at requests where the Content-Type header matches the type option. This parser accepts any Unicode encoding of the body and supports automatic inflation of gzip and deflate encodings.
 
